@@ -1,12 +1,12 @@
 {
-    "version": "0.12.10",
+    "version": "0.12.11",
     "description": "Probe an LLM and return host policy: max tools, edit format, XML fallback, JSON repair",
     "homepage": "https://github.com/canact/canact",
     "license": "MIT OR Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/canact/canact/releases/download/v0.12.10/canact-x86_64-pc-windows-msvc.zip",
-            "hash": "b27a306d3ba0ad114f0e9f17bec8f1c72e5da707d168122b9abc969c62cd8737"
+            "url": "https://github.com/canact/canact/releases/download/v0.12.11/canact-x86_64-pc-windows-msvc.zip",
+            "hash": "52c1b627170ae44f800c39392de7fc0225d30ea7cd26597c763c83e00f183760"
         }
     },
     "bin": "canact.exe",
